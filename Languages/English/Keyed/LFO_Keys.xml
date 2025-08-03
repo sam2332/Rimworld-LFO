@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  
+  <!-- Settings Category -->
+  <LFO_SettingsCategory>Lasting First Out (LFO)</LFO_SettingsCategory>
+  <LFO_SettingsTitle>Lasting First Out (LFO) Settings</LFO_SettingsTitle>
+  
+  <!-- Global Settings -->
+  <LFO_GlobalSettings>Global Settings</LFO_GlobalSettings>
+  <LFO_EnableLFO>Enable Lasting First Out prioritization</LFO_EnableLFO>
+  <LFO_EnableLFO_Tooltip>Globally enable or disable LFO prioritization for all systems.</LFO_EnableLFO_Tooltip>
+  <LFO_DebugMode>Enable debug mode</LFO_DebugMode>
+  <LFO_DebugMode_Tooltip>Enable debug logging and additional diagnostic information.</LFO_DebugMode_Tooltip>
+  <LFO_ShowDebugMessages>Show detailed debug messages</LFO_ShowDebugMessages>
+  <LFO_ShowDebugMessages_Tooltip>Show detailed debug messages in the log for troubleshooting.</LFO_ShowDebugMessages_Tooltip>
+  
+  <!-- Production Bills Settings -->
+  <LFO_ProductionBillsSettings>Production Bills Settings</LFO_ProductionBillsSettings>
+  <LFO_EnableForProductionBills>Enable for production bills</LFO_EnableForProductionBills>
+  <LFO_EnableForProductionBills_Tooltip>Apply LFO prioritization when selecting ingredients for production bills.</LFO_EnableForProductionBills_Tooltip>
+  <LFO_EnableForCookingBills>Enable for cooking bills</LFO_EnableForCookingBills>
+  <LFO_EnableForDrugBills>Enable for drug production bills</LFO_EnableForDrugBills>
+  <LFO_EnableForCraftingBills>Enable for crafting bills</LFO_EnableForCraftingBills>
+  <LFO_EnableForSmithingBills>Enable for smithing bills</LFO_EnableForSmithingBills>
+  <LFO_EnableForTailoringBills>Enable for tailoring bills</LFO_EnableForTailoringBills>
+  <LFO_EnableForSculptingBills>Enable for sculpting bills</LFO_EnableForSculptingBills>
+  <LFO_EnableForMedicineBills>Enable for medicine production bills</LFO_EnableForMedicineBills>
+  
+  <!-- Smelting & Destruction Settings -->
+  <LFO_SmeltingSettings>Smelting &amp; Destruction Settings</LFO_SmeltingSettings>
+  <LFO_EnableForSmelting>Enable for smelting</LFO_EnableForSmelting>
+  <LFO_EnableForDestruction>Enable for destruction</LFO_EnableForDestruction>
+  <LFO_EnableForRecycling>Enable for recycling</LFO_EnableForRecycling>
+  
+  <!-- Butchering Settings -->
+  <LFO_ButcheringSettings>Butchering Settings</LFO_ButcheringSettings>
+  <LFO_EnableForButchering>Enable for butchering</LFO_EnableForButchering>
+  <LFO_EnableForCorpseHandling>Enable for corpse handling</LFO_EnableForCorpseHandling>
+  
+  <!-- Hauling Settings -->
+  <LFO_HaulingSettings>Hauling Settings</LFO_HaulingSettings>
+  <LFO_EnableForHauling>Enable for hauling jobs</LFO_EnableForHauling>
+  <LFO_EnableForStorageHauling>Enable for storage hauling</LFO_EnableForStorageHauling>
+  <LFO_EnableForStockpileHauling>Enable for stockpile hauling</LFO_EnableForStockpileHauling>
+  
+  <!-- Priority Weight Settings -->
+  <LFO_PriorityWeightSettings>Priority Weight Settings</LFO_PriorityWeightSettings>
+  <LFO_RotProgressWeight>Rot progress weight</LFO_RotProgressWeight>
+  <LFO_RotProgressWeight_Tooltip>How much to prioritize items based on rot progress. Higher values mean rotting items are selected first more aggressively.</LFO_RotProgressWeight_Tooltip>
+  <LFO_HitPointsWeight>Hit points weight</LFO_HitPointsWeight>
+  <LFO_HitPointsWeight_Tooltip>How much to prioritize damaged items. Higher values mean damaged items are selected first more aggressively.</LFO_HitPointsWeight_Tooltip>
+  <LFO_MarketValueWeight>Market value weight</LFO_MarketValueWeight>
+  <LFO_MarketValueWeight_Tooltip>How much to prioritize low-value items. Higher values mean cheaper items are selected first more aggressively.</LFO_MarketValueWeight_Tooltip>
+  <LFO_DistanceWeight>Distance weight</LFO_DistanceWeight>
+  <LFO_DistanceWeight_Tooltip>How much to prioritize closer items. Higher values mean nearby items are selected first more aggressively.</LFO_DistanceWeight_Tooltip>
+  <LFO_StackSizeWeight>Stack size weight</LFO_StackSizeWeight>
+  <LFO_StackSizeWeight_Tooltip>How much to prioritize smaller stacks. Higher values mean smaller stacks are selected first more aggressively.</LFO_StackSizeWeight_Tooltip>
+  
+  <!-- Advanced Settings -->
+  <LFO_AdvancedSettings>Advanced Settings</LFO_AdvancedSettings>
+  <LFO_RespectBillFilters>Respect bill filters</LFO_RespectBillFilters>
+  <LFO_RespectForbiddenItems>Respect forbidden items</LFO_RespectForbiddenItems>
+  <LFO_RespectReservations>Respect item reservations</LFO_RespectReservations>
+  <LFO_EnableSmartStackHandling>Enable smart stack handling</LFO_EnableSmartStackHandling>
+  <LFO_PrioritizeSmallStacks>Prioritize small stacks</LFO_PrioritizeSmallStacks>
+  <LFO_EnablePreferredStorage>Enable preferred storage</LFO_EnablePreferredStorage>
+  
+  <!-- Performance Settings -->
+  <LFO_PerformanceSettings>Performance Settings</LFO_PerformanceSettings>
+  <LFO_MaxItemsToSort>Maximum items to sort</LFO_MaxItemsToSort>
+  <LFO_SortingCacheTime>Sorting cache time (seconds)</LFO_SortingCacheTime>
+  <LFO_EnablePerformanceOptimizations>Enable performance optimizations</LFO_EnablePerformanceOptimizations>
+  <LFO_EnableAsyncSorting>Enable asynchronous sorting</LFO_EnableAsyncSorting>
+  
+  <!-- Compatibility Settings -->
+  <LFO_CompatibilitySettings>Compatibility Settings</LFO_CompatibilitySettings>
+  <LFO_EnableModCompatibilityMode>Enable mod compatibility mode</LFO_EnableModCompatibilityMode>
+  <LFO_FallbackToVanillaSorting>Fallback to vanilla sorting on errors</LFO_FallbackToVanillaSorting>
+  <LFO_DisableForModdedWorkbenches>Disable for modded workbenches</LFO_DisableForModdedWorkbenches>
+  
+  <!-- UI Settings -->
+  <LFO_UISettings>User Interface Settings</LFO_UISettings>
+  <LFO_ShowIngredientTooltips>Show ingredient tooltips</LFO_ShowIngredientTooltips>
+  <LFO_HighlightLFOItems>Highlight LFO prioritized items</LFO_HighlightLFOItems>
+  <LFO_ShowLFOScoreInTooltips>Show LFO score in tooltips</LFO_ShowLFOScoreInTooltips>
+  
+  <!-- Actions -->
+  <LFO_ResetToDefaults>Reset to Defaults</LFO_ResetToDefaults>
+  
+  <!-- Tooltips and Descriptions -->
+  <LFO_TooltipAddition>This bill uses LFO prioritization to select the most perishable or damaged ingredients first.</LFO_TooltipAddition>
+  
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <!-- Unique identifier for your mod - change this to something unique -->
+  <packageId>LFO.ProgrammerLily.com</packageId>
+  
+  <!-- Display name of your mod -->
+  <name>[PL] Lasting First Out (LFO)</name>
+  
+  <!-- Author information -->
+  <author>ProgrammerLily</author>
+  
+  <!-- Mod description -->
+  <description>Globally improve resource and waste management by prioritizing decayed, rotting, or damaged items for all jobs involving item selection—including production, smelting, butchering, and hauling—so that the most perishable or deteriorated items are consumed or destroyed first.
+
+♻️ LFO Ingredient Selection for All Bills
+🔥 LFO Junk Smelting and Butchering  
+📦 LFO Hauling Prioritization
+🧠 Smart Tie-Breaking
+🛠️ Comprehensive Mod Settings</description>
+  
+  <!-- Supported game versions -->
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  
+  <!-- URL to your mod's page or repository (optional) -->
+  <url>https://github.com/ProgrammerLily/LFO</url>
+  
+  <!-- Load order dependencies (optional) -->
+  <!-- Force this mod to load after the core game -->
+  <forceLoadAfter>
+    <li>Ludeon.RimWorld</li>
+  </forceLoadAfter>
+  
+  <!-- Mod version (optional but recommended) -->
+  <modVersion>1.0.0</modVersion>
+  
+</ModMetaData>
